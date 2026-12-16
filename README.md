@@ -46,3 +46,7 @@ Outputs appear in `data`, `reports` and `figures`.
 ## Next empirical step
 
 Replace simulation assumptions with consented Kyrgyz field data, employer or platform stage outcomes, public job-advertisement data and qualitative evidence on consultation and contestation. The simulation provides the audit architecture and hypotheses for that empirical study.
+
+## Author
+
+Aizirek Abdykaimova, American University of Central Asia. ORCID - https://orcid.org/0009-0005-1331-8645
