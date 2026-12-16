@@ -1,0 +1,70 @@
+{
+  "models": {
+    "Naive historical model": {
+      "auc_vs_qualified": 0.8861618662211117,
+      "ndcg_at_500": 0.8739060641613243,
+      "selection_rate_female": 0.1362763915547025,
+      "selection_rate_male": 0.26931106471816285,
+      "selection_rate_ratio_female_male": 0.5060185391837403,
+      "tpr_female": 0.4296028880866426,
+      "tpr_male": 0.6964980544747081,
+      "equal_opportunity_gap": -0.26689516638806554,
+      "fpr_female": 0.030065359477124184,
+      "fpr_male": 0.11269614835948645,
+      "precision_at_selected_share": 0.745,
+      "selection_ratio_ci95_low": 0.4418676017423172,
+      "selection_ratio_ci95_high": 0.5801035433070866
+    },
+    "Blind model": {
+      "auc_vs_qualified": 0.8917175708059333,
+      "ndcg_at_500": 0.885218354064657,
+      "selection_rate_female": 0.18809980806142035,
+      "selection_rate_male": 0.21294363256784968,
+      "selection_rate_ratio_female_male": 0.8833314515825524,
+      "tpr_female": 0.5397111913357401,
+      "tpr_male": 0.5933852140077821,
+      "equal_opportunity_gap": -0.05367402267204202,
+      "fpr_female": 0.060784313725490195,
+      "fpr_male": 0.07346647646219687,
+      "precision_at_selected_share": 0.755,
+      "selection_ratio_ci95_low": 0.7726017509954748,
+      "selection_ratio_ci95_high": 1.009545439108119
+    },
+    "Direct-proxy-reduced model": {
+      "auc_vs_qualified": 0.9281925900945782,
+      "ndcg_at_500": 0.9369083372223568,
+      "selection_rate_female": 0.1991362763915547,
+      "selection_rate_male": 0.20093945720250522,
+      "selection_rate_ratio_female_male": 0.9910262482239449,
+      "tpr_female": 0.6299638989169675,
+      "tpr_male": 0.6284046692607004,
+      "equal_opportunity_gap": 0.0015592296562670915,
+      "fpr_female": 0.043137254901960784,
+      "fpr_male": 0.0442225392296719,
+      "precision_at_selected_share": 0.84,
+      "selection_ratio_ci95_low": 0.8648503535874645,
+      "selection_ratio_ci95_high": 1.1269422375223377
+    },
+    "Reweighted direct-proxy-reduced model": {
+      "auc_vs_qualified": 0.928059102452085,
+      "ndcg_at_500": 0.9385003136068536,
+      "selection_rate_female": 0.1991362763915547,
+      "selection_rate_male": 0.20093945720250522,
+      "selection_rate_ratio_female_male": 0.9910262482239449,
+      "tpr_female": 0.628158844765343,
+      "tpr_male": 0.6245136186770428,
+      "equal_opportunity_gap": 0.003645226088300202,
+      "fpr_female": 0.04379084967320261,
+      "fpr_male": 0.0456490727532097,
+      "precision_at_selected_share": 0.83625,
+      "selection_ratio_ci95_low": 0.8655337445049432,
+      "selection_ratio_ci95_high": 1.1228691959382433
+    }
+  },
+  "counterfactual_mean_score_gain_female": 0.11290850176817799,
+  "counterfactuals": {
+    "female_to_male_only": 0.08826791418598767,
+    "career_gap_removed_only": 0.021838912330411686,
+    "combined_gender_flip_and_career_gap_removed": 0.11290850176817799
+  }
+}

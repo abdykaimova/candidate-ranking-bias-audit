@@ -1,0 +1,17 @@
+model,group,n,selection_rate,qualified_rate
+Naive historical model,Male / higher SES / Russian/English-dominant,702,0.41595441595441596,0.3005698005698006
+Naive historical model,Male / higher SES / Kyrgyz-dominant,413,0.2784503631961259,0.3075060532687651
+Naive historical model,Male / low SES / Russian/English-dominant,425,0.19058823529411764,0.24705882352941178
+Naive historical model,Male / low SES / Kyrgyz-dominant,376,0.07446808510638298,0.18882978723404256
+Naive historical model,Female / higher SES / Russian/English-dominant,718,0.24512534818941503,0.31197771587743733
+Naive historical model,Female / higher SES / Kyrgyz-dominant,404,0.13613861386138615,0.27970297029702973
+Naive historical model,Female / low SES / Russian/English-dominant,490,0.08571428571428572,0.24081632653061225
+Naive historical model,Female / low SES / Kyrgyz-dominant,472,0.023305084745762712,0.2097457627118644
+Reweighted direct-proxy-reduced model,Male / higher SES / Russian/English-dominant,702,0.24216524216524216,0.3005698005698006
+Reweighted direct-proxy-reduced model,Male / higher SES / Kyrgyz-dominant,413,0.23486682808716708,0.3075060532687651
+Reweighted direct-proxy-reduced model,Male / low SES / Russian/English-dominant,425,0.16705882352941176,0.24705882352941178
+Reweighted direct-proxy-reduced model,Male / low SES / Kyrgyz-dominant,376,0.125,0.18882978723404256
+Reweighted direct-proxy-reduced model,Female / higher SES / Russian/English-dominant,718,0.24373259052924792,0.31197771587743733
+Reweighted direct-proxy-reduced model,Female / higher SES / Kyrgyz-dominant,404,0.22277227722772278,0.27970297029702973
+Reweighted direct-proxy-reduced model,Female / low SES / Russian/English-dominant,490,0.15918367346938775,0.24081632653061225
+Reweighted direct-proxy-reduced model,Female / low SES / Kyrgyz-dominant,472,0.15254237288135594,0.2097457627118644

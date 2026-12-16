@@ -1,0 +1,4 @@
+intervention,mean_score_change_female_candidates
+female_to_male_only,0.08826791418598767
+career_gap_removed_only,0.021838912330411686
+combined_gender_flip_and_career_gap_removed,0.11290850176817799

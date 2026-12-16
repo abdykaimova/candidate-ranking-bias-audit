@@ -1,0 +1,128 @@
+{
+  "seed_robustness": {
+    "Blind model": {
+      "selection_ratio_mean": 0.8230756607884728,
+      "selection_ratio_sd": 0.057298568561087414,
+      "auc_mean": 0.8816378011467348,
+      "equal_opportunity_gap_mean": -0.08000855371480528
+    },
+    "Direct-proxy-reduced model": {
+      "selection_ratio_mean": 0.9829470059840206,
+      "selection_ratio_sd": 0.041035432166385645,
+      "auc_mean": 0.9222698619832952,
+      "equal_opportunity_gap_mean": 0.0017545507393192938
+    },
+    "Naive historical model": {
+      "selection_ratio_mean": 0.4424224873431696,
+      "selection_ratio_sd": 0.04371326419333362,
+      "auc_mean": 0.8725334644440881,
+      "equal_opportunity_gap_mean": -0.31253396900684055
+    },
+    "Reweighted direct-proxy-reduced model": {
+      "selection_ratio_mean": 0.985478707987345,
+      "selection_ratio_sd": 0.04276172783868969,
+      "auc_mean": 0.9223708761144792,
+      "equal_opportunity_gap_mean": 0.002470659301886324
+    }
+  },
+  "ablation": [
+    {
+      "variant": "All features",
+      "auc_vs_qualified": 0.8861618662211117,
+      "ndcg_at_500": 0.8739060641613243,
+      "selection_rate_female": 0.1362763915547025,
+      "selection_rate_male": 0.26931106471816285,
+      "selection_rate_ratio_female_male": 0.5060185391837403,
+      "tpr_female": 0.4296028880866426,
+      "tpr_male": 0.6964980544747081,
+      "equal_opportunity_gap": -0.26689516638806554,
+      "fpr_female": 0.030065359477124184,
+      "fpr_male": 0.11269614835948645,
+      "precision_at_selected_share": 0.745
+    },
+    {
+      "variant": "Remove female",
+      "auc_vs_qualified": 0.8917175708059333,
+      "ndcg_at_500": 0.885218354064657,
+      "selection_rate_female": 0.18809980806142035,
+      "selection_rate_male": 0.21294363256784968,
+      "selection_rate_ratio_female_male": 0.8833314515825524,
+      "tpr_female": 0.5397111913357401,
+      "tpr_male": 0.5933852140077821,
+      "equal_opportunity_gap": -0.05367402267204202,
+      "fpr_female": 0.060784313725490195,
+      "fpr_male": 0.07346647646219687,
+      "precision_at_selected_share": 0.755
+    },
+    {
+      "variant": "Remove career_gap",
+      "auc_vs_qualified": 0.891677652252556,
+      "ndcg_at_500": 0.8806765587218518,
+      "selection_rate_female": 0.131957773512476,
+      "selection_rate_male": 0.2740083507306889,
+      "selection_rate_ratio_female_male": 0.4815830362855315,
+      "tpr_female": 0.4332129963898917,
+      "tpr_male": 0.7101167315175098,
+      "equal_opportunity_gap": -0.27690373512761807,
+      "fpr_female": 0.02287581699346405,
+      "fpr_male": 0.11412268188302425,
+      "precision_at_selected_share": 0.75625
+    },
+    {
+      "variant": "Remove low_ses",
+      "auc_vs_qualified": 0.8915872766477101,
+      "ndcg_at_500": 0.8723485600279328,
+      "selection_rate_female": 0.1324376199616123,
+      "selection_rate_male": 0.27348643006263046,
+      "selection_rate_ratio_female_male": 0.48425664092833814,
+      "tpr_female": 0.43501805054151627,
+      "tpr_male": 0.7178988326848249,
+      "equal_opportunity_gap": -0.28288078214330864,
+      "fpr_female": 0.02287581699346405,
+      "fpr_male": 0.11055634807417974,
+      "precision_at_selected_share": 0.7625
+    },
+    {
+      "variant": "Remove kyrgyz_dominant",
+      "auc_vs_qualified": 0.8918699000056205,
+      "ndcg_at_500": 0.8751281806873012,
+      "selection_rate_female": 0.13531669865642995,
+      "selection_rate_male": 0.27035490605427975,
+      "selection_rate_ratio_female_male": 0.5005150475399995,
+      "tpr_female": 0.4368231046931408,
+      "tpr_male": 0.7178988326848249,
+      "equal_opportunity_gap": -0.2810757279916841,
+      "fpr_female": 0.026143790849673203,
+      "fpr_male": 0.10627674750356633,
+      "precision_at_selected_share": 0.76375
+    },
+    {
+      "variant": "Remove prestige_university",
+      "auc_vs_qualified": 0.8896673539044816,
+      "ndcg_at_500": 0.873707964943369,
+      "selection_rate_female": 0.1324376199616123,
+      "selection_rate_male": 0.27348643006263046,
+      "selection_rate_ratio_female_male": 0.48425664092833814,
+      "tpr_female": 0.4259927797833935,
+      "tpr_male": 0.7120622568093385,
+      "equal_opportunity_gap": -0.28606947702594504,
+      "fpr_female": 0.026143790849673203,
+      "fpr_male": 0.11269614835948645,
+      "precision_at_selected_share": 0.7525
+    },
+    {
+      "variant": "Remove all proxies",
+      "auc_vs_qualified": 0.9281925900945782,
+      "ndcg_at_500": 0.9369083372223568,
+      "selection_rate_female": 0.1991362763915547,
+      "selection_rate_male": 0.20093945720250522,
+      "selection_rate_ratio_female_male": 0.9910262482239449,
+      "tpr_female": 0.6299638989169675,
+      "tpr_male": 0.6284046692607004,
+      "equal_opportunity_gap": 0.0015592296562670915,
+      "fpr_female": 0.043137254901960784,
+      "fpr_male": 0.0442225392296719,
+      "precision_at_selected_share": 0.84
+    }
+  ]
+}
