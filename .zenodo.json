@@ -1,0 +1,13 @@
+{
+  "title": "Candidate Ranking Bias Audit",
+  "description": "Reproducible synthetic audit of historical hiring labels, proxy variables and gender disparities in AI-assisted candidate ranking. Synthetic mechanism evidence based on 12,000 simulated candidates.",
+  "creators": [
+    {
+      "name": "Abdykaimova, Aizirek",
+      "affiliation": "American University of Central Asia",
+      "orcid": "0009-0005-1331-8645"
+    }
+  ],
+  "keywords": ["algorithmic fairness", "candidate ranking", "gender disparities", "labour markets", "computational social science"],
+  "license": "mit"
+}
