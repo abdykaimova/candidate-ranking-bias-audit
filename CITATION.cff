@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Candidate Ranking Bias Audit"
+type: software
+authors:
+  - family-names: "Abdykaimova"
+    given-names: "Aizirek"
+    orcid: "https://orcid.org/0009-0005-1331-8645"
+    affiliation: "American University of Central Asia"
+version: "2.1.0"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25307053"
+url: "https://github.com/abdykaimova/candidate-ranking-bias-audit"
+license: MIT
+abstract: "Reproducible synthetic audit of gender disparities in AI-assisted candidate ranking. Simulation only, no real employer or platform evaluated."
+keywords:
+  - algorithmic fairness
+  - candidate ranking
+  - gender disparities
+  - computational social science
+  - Kyrgyzstan
